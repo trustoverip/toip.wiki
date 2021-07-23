@@ -1,5 +1,5 @@
 ## Definition
-An **Assurance Community** is a [community](community) that supports its members as they seek to increase their confidence in the [SSI infrastructure](ssi-infrastructure) and/or (specific) [qualifications](qualified-data) of the data exchanged through that infrastructure." The nature of a community being that its members share some common ground ensures that this objective may be realized by exploing that existing common ground.
+An **SSI Assurance Community** is a [community](community) that supports its members as they seek to increase their confidence in the [SSI infrastructure](ssi-infrastructure) and/or (specific) [qualifications](qualified-data) of the data exchanged through that infrastructure." The nature of a community being that its members share some common ground ensures that this objective may be realized by exploing that existing common ground.
 
 Here are some functions that an assurance community may contemplate of performing:
 - act as a [governing party](governor) for a set of [credential types](credential-type).
