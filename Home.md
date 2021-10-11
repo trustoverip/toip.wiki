@@ -1,6 +1,6 @@
 Welcome to the ToIP General [terms wiki](https://github.com/trustoverip/ctwg-terms/wiki/terms-wiki). The [scope](https://github.com/trustoverip/ctwg-terms/wiki/scope) of this wiki is [terms](https://github.com/trustoverip/ctwg-terms/wiki/term) whose meaning is intended be consistent throughout all ToIP deliverables (specifications, recommendations, guides, white papers). The tag for this terms wiki is:
 
-* **#toip**
+**#toip**
 
 This terms wiki should **not** include:
 
