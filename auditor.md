@@ -7,3 +7,4 @@ The [party](https://essif-lab.github.io/framework/docs/essifLab-glossary#party) 
 ## See Also
 * [governing authority](governing-authority)
 * [governance framework](governance-framework)
+* [audit accreditor](audit-accreditor)
