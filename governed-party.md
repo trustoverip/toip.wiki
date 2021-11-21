@@ -1,11 +1,16 @@
 ## Definition
-The [party](https://essif-lab.github.io/framework/docs/essifLab-glossary#party) which acts as a recognized role within a governing community and agrees to abide by a particular [governance framework](governance-framework). 
+A [party](party) whose [actors](actor) perform in a [role] defined by a [governance framework](governance-framework).
+
+## Examples
+* The [legal entity] acting in the role of an [issuer] or a [verifier] under the terms of a [governance framework](governance-framework) is a governed party.
 
 ## Notes
-Governed parties implement human auditable, technical infrastructure and machine-readable engine controls and credential formats to demonstrate its
-posture that it is compliant with those criteria. They hold themselves out to a trust assurance scheme which evaluates their criteria conformance resulting in auditor compliance reports used for continuous improvement or actions taken by governing parties to withdraw a party’s
-right to participate in their governing community. 
+* Governed parties agree to conform to [policies] and to implement [rules] defined by a [governance framework](governance-framework).
+* The [actions] of governed parties can be subject to auditing as defined by the [trust assurance] component of a [governance framework](governance-framework).
 
 ## See Also
 * [governing authority](governing-authority)
 * [governance framework](governance-framework)
+
+## Tags
+* **#gswg**
