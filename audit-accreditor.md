@@ -1,5 +1,5 @@
 ## Definition
-The [party](https://essif-lab.github.io/framework/docs/essifLab-glossary#party) which evaluates an applicant [auditor](auditor) for their competence, independence and quality control measures and approves them to attest to audit criteria of a [governed party](governed-party) derived from a [governance framework](governance-framework). It may issue compliance credentials if an approved auditor can attest to audit criteria without qualification and place those credentials on credential on a [credential registry](credential-registry) and add their entry to the [trust registry](trust-registry). 
+The [party](party) which evaluates an applicant [auditor](auditor) for their competence, independence and quality control measures and approves them to make [attestations] about [governed parties](governed-party) under the authority of a [governance framework](governance-framework).
 
 ## Examples 
 * [American Institute of Certified Public Accountants](https://www.aicpa.org/home)
@@ -10,3 +10,6 @@ The [party](https://essif-lab.github.io/framework/docs/essifLab-glossary#party) 
 
 ## See Also
 * [auditor](auditor)
+
+## Tags
+* **#gswg**
