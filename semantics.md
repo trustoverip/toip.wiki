@@ -10,5 +10,3 @@ The ability to distinguish between (non)semantics helps us to better understand 
 <!--REQUIRED--How is this semantics different from related ideas? What are essential characteristics that must be true? This is where you specify the [intensional definition](https://en.wikipedia.org/wiki/Extensional_and_intensional_definitions) of the semantics, i.e. the necessary and sufficient conditions for when the term should be used. This makes that the semanticsomes crystal clear. In the case of nouns, this is equivalent to specifying the properties that an object needs to have in order to be counted as a referent of the term.-->
 A semantics is a mapping, in a specific [scope](scope), between (tangible) [terms](term) and (intangible) [concepts](concept) (their meaning, the ideas behind it).
 
-## Tags
-#ctwg #essiflab #essiflab-framework
