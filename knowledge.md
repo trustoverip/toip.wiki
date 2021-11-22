@@ -14,5 +14,3 @@ The intangible sum of what is known to some [party](party), as well as the famil
 - a knowledge includes the rules that its [party](party) has decided constitutes valid [Logics](https://en.wikipedia.org/wiki/Logic) (i.e. rules for reasoning). Such logics are usually not [formal](https://en.wikipedia.org/wiki/Formal_system), or [mathematical logics](https://en.wikipedia.org/wiki/Mathematical_logic).
 - In order for reasoning with, or transferring Knowledge, it must be made explicit, e.g. in writing, speech, digitally or otherwise. The mapping of knowledge onto such representations is called '[semantics](https://en.wikipedia.org/wiki/Semantics)'. Every [party](party) determines which semantics it chooses to use.
 
-## Tags
-#ctwg #essiflab #essiflab-framework
