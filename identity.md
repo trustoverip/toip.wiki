@@ -26,5 +26,3 @@ If Bob had just met Alice for the first time, and hadn't seen her coming in a ca
 -----
 [^1]: This is the definition of [RFC 3986, Section 1.1.](https://tools.ietf.org/html/rfc3986#section-1.1) but without the requirement of complying with URI syntax constraints. Note that there is consensus in the literature about this. For example, [(Allen, 2016)](http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html) defines 'Identity' as “A name or other label that uniquely identifies an identity.”. [Pfitzmann and Hansen, 2010](https://dud.inf.tu-dresden.de/literatur/Anon_Terminology_v0.34.pdf) say (in footnote 57): “A name or another bit string”. The [DID-core specification](https://www.w3.org/TR/did-core/) of W3C [defines 'decentralized identitys' as specializations of URIs](https://www.w3.org/TR/did-core/#dfn-decentralized-identitys).
 
-## Tags
-#ctwg #essiflab #essiflab-framework
