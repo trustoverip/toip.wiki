@@ -24,5 +24,3 @@ For [digital-actors](digital-actor) such guidance consists of [digital policies]
 - [Holder Policy](holder-policy)
 - [Wallet Policy](wallet-policy)
 
-## Tags
-#ctwg #essiflab #essiflab-framework
