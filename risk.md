@@ -15,5 +15,4 @@ The concept of (managing) risk enables their [owners](owner) to become and stay 
 ## References
 
 [1]: NRM, [ISO 27000:2016](https://www.iso.org/obp/ui#iso:std:iso-iec:27000:ed-4:v1:en)
-## Tags
-#ctwg #essiflab #essiflab-framework
+
