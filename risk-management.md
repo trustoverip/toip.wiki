@@ -14,5 +14,4 @@ An Risk Management (process) is a set of related [Activities](action-type) that 
 A Centralized Risk management (process) is a Risk Management process that only takes the interests parties other than the one that runs the process into account if that is a (net) benefit to that party.
 
 A Decentralized Risk management (process) is a Risk Management process that aims to manage the risks of the [party](party) that runs it, as well as contribute to the management of risks of parties with which the party has a relationship.
-## Tags
-#ctwg #essiflab #essiflab-framework
+
