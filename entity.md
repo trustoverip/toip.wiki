@@ -10,5 +10,3 @@ Something, anything, that some [party](party) knows to exist
 ## Related Concepts
 - A [legal entity](legal-entity) is an entity that is known by (i.e. registered in the [knowledge](knowledge) of) a [party](party) that operates the [legal system](legal-system) of a [jurisdiction](jurisdiction). (Details are in the [Jurisdictions pattern](pattern-jurisdiction))
 
-## Tags
-#ctwg #essiflab #essiflab-framework
