@@ -7,5 +7,4 @@ The perspective that the eSSIF-Lab framework takes is that of supporting (autono
 
 ## Purpose
 The purpose of having the term [Self-Sovereign Identity (SSI)](self-sovereign-identity) is that it is an easy way to indicate what is within and what is outside the scope of the eSSIF-Lab framework. Anything in scope is covered by this term, and everything else is not.
-## Tags
-#ctwg #essiflab #essiflab-framework
+
