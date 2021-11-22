@@ -20,5 +20,3 @@ A **Legal Entity** is an [entity](entity) that is known by and recognized to exi
 ## Notes
 A legal entity does not necessarily have an existence outside of its [jurisdiction](jurisdiction). For example, the rules of many legal jurisdictions specify criteria for entities to have their own legal rights and obligations - being a 'legal person' albeit not a human being (which is then called a 'natural person'). A 'limited liability partnership' or an 'incorporated entity' are examples of such constructs (for specific jurisdictions). See e.g. [Separate Legal Entities](https://hallellis.co.uk/separate-legal-entities-meaning/)
 
-## Tags
-#ctwg #essiflab #essiflab-framework
