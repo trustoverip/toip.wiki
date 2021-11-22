@@ -16,5 +16,3 @@ Since every [party](party) is autonomous in its decision making, any argument th
 ## Purpose
 The purpose of having the term [Self-Sovereignty](self-sovereignty) is to emphasize that every [party](party) is autonomous/self-sovereign and make people aware of the implications that this has.
 
-## Tags
-#ctwg #essiflab #essiflab-framework
