@@ -12,5 +12,3 @@ This implies that the SSI Infrastructure (a 'hard' infratstructure) needs to be 
 ## Purpose
 The **SSI Infrastructure** supports the sustainable functionality of [parties](party) by providing IT services and facilities necessary for (electronic) [transactions](transaction) to be negotiated and executed.
 
-## Tags
-#ctwg #essiflab #essiflab-framework
