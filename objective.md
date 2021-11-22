@@ -12,5 +12,3 @@ A text representing something toward which a [party](party) directs its efforts:
 - most people have the objective 'stay alive'.
 - the equivalent in organizations is 'continuation of its existence' (many operate 'business-continuity processes' to realize this, and to identify and mitigate any associated risks).
 
-## Tags
-#ctwg #essiflab #essiflab-framework
