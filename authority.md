@@ -14,5 +14,4 @@ An Authority is a [party](party), part of whose [knowledge](knowledge) (e.g. dec
 A Centralized Authority is an [authority](authority) that imposes this part of its [knowledge](knowledge) on other [parties](party).
 
 A Decentralized Authority is an [authority](authority) that makes its [knowledge](knowledge) available and leaves it entirely up to other [parties](party) to decide whether or not to follow or use it.
-## Tags
-#ctwg #essiflab #essiflab-framework
+
