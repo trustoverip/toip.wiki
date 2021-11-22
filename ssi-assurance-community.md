@@ -10,5 +10,4 @@ Here are some functions that an assurance community may contemplate of performin
 - act as a KeySmith (**also to be elaborated on**)
 
 The initial ideas for SSI Assurance Communities can be read in the paper "[Decentralized SSI Governance, the missing link in automating business decisions](https://docs.google.com/document/d/1FQTxzQ9z9Tv-WA_UYyfF8AgvEfBYBWRgGvSdjsQof4s/edit#heading=h.cj0pu3kcmf2q)".
-## Tags
-#ctwg #essiflab #essiflab-framework
+
