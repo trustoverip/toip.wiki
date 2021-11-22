@@ -8,6 +8,3 @@ The purpose of forming, or being part of an ecosystem, is that a [party](party) 
 
 ## Criterion
 A Ecosystem is a set of at least two (autonomous) [parties](party) whose individual work complements that of others, and is of benefit to the set as a whole.
-
-## Tags
-#ctwg #essiflab #essiflab-framework
