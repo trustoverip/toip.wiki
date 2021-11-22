@@ -10,6 +10,3 @@ In decentralized contexts, the assumption is that all [parties](party) are auton
 
 ## Criterion
 A Community is an [organization](organization) that has one or more [objectives](objective) that seeks to facilitate the cooperation between at least two [parties](party) based on interests that these [parties](party) share as each of them seeks to realize its own, individual [objectives](objective).
-
-## Tags
-#ctwg #essiflab #essiflab-framework
