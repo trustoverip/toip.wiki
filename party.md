@@ -48,6 +48,3 @@ The term '[Identity Owner](https://docs.google.com/document/d/1gfIz5TT0cNp2kxGML
 [^2]: Parties need not make all their knowledge tangible; specifically, people are known to know much more than they can ever express (convert into [data](data))
 
 [^3]: While the case can be made that (some) electronic components can reason, they do not do so in a self-sovereign fashion as intended by this definition. We do not want to discuss AI-equipment here.
-
-## Tags
-#ctwg #essiflab #essiflab-framework
