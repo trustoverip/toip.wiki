@@ -21,6 +21,3 @@ Entity that is capable of actually executing [actions](action) (acting, doing th
 - [peer actor](peer-actor)
 - [agent](agent)
 - [principal](principal)
-
-## Tags
-#ctwg #essiflab #essiflab-framework
