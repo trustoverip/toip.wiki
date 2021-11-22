@@ -17,6 +17,3 @@ A [party](party) is said to be the **owner** of some [(legal) entity](legal-enti
 ## Related Concepts
 - [Ownership relation](ownership)
 - [Owned](owned)
-
-## Tags
-#ctwg #essiflab #essiflab-framework
