@@ -33,5 +33,3 @@ A **policy** is
 - [Issuer Policy](issuer-policy)
 - [Holder Policy](holder-policy)
 - [Wallet Policy](wallet-policy)
-## Tags
-#ctwg #essiflab #essiflab-framework
