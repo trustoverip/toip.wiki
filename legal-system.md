@@ -17,5 +17,3 @@ A system in which rules are defined ([legislature](https://en.wikipedia.org/wiki
 - families have a legal system, where the rules may or may not change regularly, enforcement may not always be consistent, and conflict resolution may be ad-hoc.
 - individual people can be said to have a legal system of their own, containing e.g. rules for ethics and morals.
 
-## Tags
-#ctwg #essiflab #essiflab-framework
