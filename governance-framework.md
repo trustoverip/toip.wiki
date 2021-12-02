@@ -1,2 +1,2 @@
 ## See
-[governance framework](https://github.com/trustoverip/gswg/wiki/governance-framework) in the GSWG terms wiki.
+[governance framework](https://trustoverip.github.io/gswg/glossary#governance-framework) in the **#gswg** glossary.
