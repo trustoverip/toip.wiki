@@ -2,7 +2,7 @@
 An [organization](https://trustoverip.github.io/essiflab/glossary.html#organization) that is part of the [governing authority](https://trustoverip.github.io/toip/glossary.html#governing-authority) of a [trust community](https://trustoverip.github.io/toip/glossary.html#trust-community).
 
 ## Purpose
-Describe the roles of different [parties](https://trustoverip.github.io/essif/glossary.html#party) within a [governing authority](https://trustoverip.github.io/toip/glossary.html#governing-authority). 
+Describe the roles of different [parties](https://trustoverip.github.io/essiflab/glossary.html#party) within a [governing authority](https://trustoverip.github.io/toip/glossary.html#governing-authority). 
 
 ## Criterion
 Must be defined in associated [governance framework](https://trustoverip.github.io/toip/glossary.html#governance-framework).
