@@ -8,9 +8,9 @@ Distinguish between public and private data storage networks
 Must be publicly accessible and store DIDs as per W3C specifcations
 
 ## Examples
-[Sovrin](https://sovrin.org/)
-[Indicio](https://indicio.tech/)
-[EarthID](https://www.myearth.id/ssi)
+* [Sovrin](https://sovrin.org/)
+* [Indicio](https://indicio.tech/)
+* [EarthID](https://www.myearth.id/ssi)
 
 ## Related Concepts
 
